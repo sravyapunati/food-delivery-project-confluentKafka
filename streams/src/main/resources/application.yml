@@ -1,0 +1,17 @@
+server:
+  port: 8082
+spring:
+  kafka:
+    bootstrap-servers: localhost:9092
+    streams:
+      application-id: food-delivery-streams
+      properties:
+        default.key.serde: org.apache.kafka.common.serialization.Serdes$StringSerde
+        default.value.serde: org.springframework.kafka.support.serializer.JsonSerde
+        spring.json.trusted.packages: "*"
+        processing.guarantee: exactly_once_v2
+        num.stream.threads: 2
+        commit.interval.ms: 1000
+logging:
+  level:
+    com.example: INFO

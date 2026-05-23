@@ -1,0 +1,4 @@
+{
+  "schema": "{\"type\":\"object\",\"title\":\"Order\",\"properties\":{\"orderId\":{\"type\":\"string\"},\"userId\":{\"type\":\"string\"},\"restaurant\":{\"type\":\"string\"},\"amount\":{\"type\":\"number\"},\"city\":{\"type\":\"string\"},\"timestamp\":{\"type\":\"string\"}},\"required\":[\"orderId\",\"userId\",\"restaurant\",\"amount\",\"city\"]}",
+  "schemaType": "JSON"
+}
